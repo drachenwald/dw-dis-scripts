@@ -3,7 +3,7 @@ google-api-python-client
 google-auth
 pandas
 # fetch_rss.py (not scheduled in the container yet)
-feedparser>=6
+feedparser>=6.0.14
 beautifulsoup4
 requests
 pyyaml
