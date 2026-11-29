@@ -1,0 +1,133 @@
+{
+   "sheets":[
+      {
+         "sheetId":"1pKNbNMZodYjyrGKpbrkl7yiaAepp8Hl9WUrl0cix-BQ",
+         "data":"CompanyWebPageData",
+         "meta":"CompanyWebPageMetadata",
+         "dest":"/srv/dis/data/archery_company.json",
+         "comment":"Archery Marshal data - contact archery@drachenwald.sca.org with questions"
+      },
+    {
+         "sheetId":"1pKNbNMZodYjyrGKpbrkl7yiaAepp8Hl9WUrl0cix-BQ",
+         "data":"ProgressionWebPageData",
+         "meta":"ProgressionWebPageMetadata",
+         "dest":"/srv/dis/data/archery_progression.json",
+         "comment":"Archery Marshal data - contact archery@drachenwald.sca.org with questions"
+      },
+
+     {
+         "sheetId":"18chjGArqenex6WNd9yxyNvah5gJD_xM5kqHEAAnUvWY",
+         "data":"MarshalWebPageData",
+         "meta":"MarshalWebPageMetadata",
+         "dest":"/srv/dis/data/archery_marshal.json",
+         "comment":"Archery Marshal data - contact archery@drachenwald.sca.org with questions"
+      },
+    {
+        "sheetId":"1mPYD-1zuydTe2ZUZ_F4Au_eCQ7TUHdSU3emY8SDZnnA",
+        "data":"MinisterOfListsRosterWebPageData",
+        "meta":"MinisterOfListsRosterWebPageMetadata",
+        "dest":"/srv/dis/data/mol_roster.json",
+        "comment":"Minister of Lists Roster data - contact mol@drachenwald.sca.org with questions"
+    },
+    {
+         "sheetId":"1aq76tjaxOT5q4c0vIRRJ6GuEaRHVmguao_XLCpZ8jVM",
+         "data":"export",
+         "meta":"metadata",
+         "dest":"/srv/dis/data/chartered_peerage.json",
+         "comment":"new special interests file"
+      },
+        {
+         "sheetId":"1aq76tjaxOT5q4c0vIRRJ6GuEaRHVmguao_XLCpZ8jVM",
+         "data":"export",
+         "meta":"metadata",
+         "dest":"/srv/dis/data/groups-special.json",
+         "comment":"new special interests file"
+      },  
+    {
+         "sheetId":"1N5PsRwDtc5S0S1SwBdzlTyL-kc6pf_4psgKW7s3bpv0",
+         "data":"RO: roles",
+         "meta":"metadata",
+         "dest":"/srv/dis/data/roles.json",
+         "comment":"roles"
+      },
+    {
+         "sheetId":"18MP8AERRDsViqOPkX0tHQ48wEgKoj6nXBEIRDyINz84",
+         "data":"people.json",
+	 "meta":"metadata",
+         "dest":"/srv/dis/data/people.json",
+         "comment":"officers, vips & royals"
+      },
+          {
+         "sheetId":"17sggZ9kXlaKRboEFTO2YJSoXAzx2ZjpUcg_wEsqRWmA",
+         "data":"export2",
+         "meta":"metadata",
+         "dest":"/srv/dis/data/branches.json",
+         "comment":"new groups file"
+      },
+
+      {
+         "sheetId":"1-3Vo-pY1NwW7ZYLcQ98XQ-uY0aLgQQ2iMy-L0F3ibns",
+         "sheet":"Sheet1",
+         "dest":"/srv/dis/data/golden-egg.json"
+      },
+      {
+         "sheetId":"170LL58lyuXszZ-EU_NNIjmZGWlWXMpkpa2fnqEHy1Gs",
+         "sheet":"Current",
+         "dest":"/srv/dis/data/navy.json"
+      },
+      {
+         "sheetId":"1kownILgL4GB-sqzkRW1GOdAhU5deDe9fGYEqemyuxBg",
+         "sheet":"website",
+         "dest":"/srv/dis/data/courtreports.json",
+         "comment":"Court Reports"
+      },
+      {
+         "sheetId":"1VFcAoS3Jvig8GAdIt4ZWviotGZ7s7EBo9aXQbFWdpEE",
+         "sheet":"Roster",
+         "dest":"/srv/dis/data/laurelroster.json",
+         "comment":"Laurel"
+      },
+      {
+         "sheetId":"18MP8AERRDsViqOPkX0tHQ48wEgKoj6nXBEIRDyINz84",
+         "sheet":"officers-website",
+         "dest":"/srv/dis/data/regnum-officers.json",
+         "comment":"regnum"
+      },
+      {
+         "sheetId":"18MP8AERRDsViqOPkX0tHQ48wEgKoj6nXBEIRDyINz84",
+         "sheet":"officers-website-in-a-box",
+         "dest":"/srv/dis/data/regnum-officers-box.json",
+         "comment":"regnum"
+      },
+      {
+         "sheetId":"18MP8AERRDsViqOPkX0tHQ48wEgKoj6nXBEIRDyINz84",
+         "sheet":"Groups-website",
+         "dest":"/srv/dis/data/regnum-groups.json",
+         "comment":"regnum"
+      },
+      {
+         "sheetId":"1y_78uLW7G7Y820xPz21JU219wWdEoOdiNETyWDDeAiw",
+         "sheet":"Sheet1",
+         "dest":"/srv/dis/data/academyofdefense.json",
+         "comment":"Defence"
+      },
+      {
+         "sheetId":"1ttE065B8xOZT3uCmhYM5RN0pMLGhToI8l7F96A-yZV0",
+         "sheet":"bidlist",
+         "dest":"/srv/dis/data/bidlist.json",
+         "comment":"calendar"
+      },
+      {
+         "sheetId":"1ttE065B8xOZT3uCmhYM5RN0pMLGhToI8l7F96A-yZV0",
+         "sheet":"Published events",
+         "dest":"/srv/dis/data/pastevents.json",
+         "comment":"calendar"
+      },
+      {
+         "sheetId":"1ttE065B8xOZT3uCmhYM5RN0pMLGhToI8l7F96A-yZV0",
+         "sheet":"public-calendar",
+         "dest":"/srv/dis/data/calendar.json",
+         "comment":"calendar"
+      }   ]
+}
+

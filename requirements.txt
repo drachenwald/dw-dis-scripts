@@ -1,0 +1,12 @@
+# google_sheets_to_json.py
+google-api-python-client
+google-auth
+pandas
+# fetch_rss.py (not scheduled in the container yet)
+feedparser>=6
+beautifulsoup4
+requests
+pyyaml
+Pillow
+feedgen
+pytz

@@ -1,0 +1,27 @@
+# Dependabot version updates: weekly pull requests, one per ecosystem.
+# Covers both images: the repo root (dw-dis-scripts) and slurp/.
+version: 2
+updates:
+  - package-ecosystem: "pip"
+    directories: ["/", "/slurp"]
+    schedule:
+      interval: "weekly"
+    groups:
+      pip:
+        patterns: ["*"]
+
+  - package-ecosystem: "docker"
+    directories: ["/", "/slurp"]
+    schedule:
+      interval: "weekly"
+    groups:
+      docker:
+        patterns: ["*"]
+
+  - package-ecosystem: "github-actions"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+    groups:
+      actions:
+        patterns: ["*"]

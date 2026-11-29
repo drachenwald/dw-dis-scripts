@@ -1,0 +1,9 @@
+.git
+.github
+*.md
+.env*
+google_dis*.json
+*service-account*.json
+*.secret
+__pycache__
+slurp/

@@ -1,0 +1,7 @@
+.git
+.github
+*.md
+credentials*
+slurp_credentials*
+*.secret
+.env*
