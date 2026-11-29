@@ -25,11 +25,11 @@ jobs:
       id-token: write
 
     steps:
-    - uses: actions/checkout@v4
+    - uses: actions/checkout@v7
 
     - name: Log in to the Container registry
       if: github.event_name != 'pull_request'
-      uses: docker/login-action@65b78e6e13532edd9afa3aa52ac7964289d1a9c1
+      uses: docker/login-action@d0b8297dd55199249f38268efae35fcb03f75aab
       with:
         registry: ${{ env.REGISTRY }}
         username: ${{ github.actor }}
@@ -37,14 +37,14 @@ jobs:
 
     - name: Extract metadata (tags, labels) for Docker
       id: meta
-      uses: docker/metadata-action@9ec57ed1fcdbf14dcef7dfbe97b2010124a938b7
+      uses: docker/metadata-action@1ec73021df0717d8bef7700a897c064453280439
       with:
         images: ${{ env.REGISTRY }}/${{ env.IMAGE_NAME }}
 
     # Pull requests only check that the image builds; pushes to main publish it.
     - name: Build and push Docker image
       id: push
-      uses: docker/build-push-action@f2a1d5e99d037542a71f64918e516c093c6f3fc4
+      uses: docker/build-push-action@701ce7f32c417b7cd6138a18eb2da89f834fa296
       with:
         context: .
         push: ${{ github.event_name != 'pull_request' }}
