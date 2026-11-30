@@ -17,5 +17,5 @@ RUN groupadd -g 10001 dis && useradd -M -u 10001 -g dis dis \
  && mkdir -p /srv/dis/data && chown -R dis:dis /srv/dis /app
 USER dis
 
-# One run per container start; scheduled by cron on the host (dw-docker/bin/job.sh).
+# One run per container start; scheduled by host cron in dw-docker (cron/crontab).
 CMD ["python", "google_sheets_to_json.py"]
