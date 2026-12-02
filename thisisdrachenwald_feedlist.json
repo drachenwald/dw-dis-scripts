@@ -26,7 +26,7 @@
 {"url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCh9sNalGMvako2XS7bb5rfA", "name": "Drachenwald Youtube Channel", "link": "https://www.youtube.com/channel/UCh9sNalGMvako2XS7bb5rfA", "merge": false, "showMedia": true, "type": "youtube"},
 {"url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCoYIXoDUGNLlya9a-TsfIuA", "name": "Alexander of Derlington's Youtube Channel", "link": "https://www.youtube.com/channel/UCoYIXoDUGNLlya9a-TsfIuA", "merge": false, "showMedia": true, "type": "youtube"},
 {"url": "https://www.knightscrossing.org/feed/", "name": "Knights Crossing", "link": "https://www.knightscrossing.org/", "merge": false, "showMedia": true, "type": "blog"},
-{"url": "https://drachenwald.sca.org/feed.xml", "name": "Drachenwald Blog", "link": "https://drachenwald.sca.org", "merge": false, "showMedia": true, "type": "blog"},
+{"url": "https://drachenwald.org/feed.xml", "name": "Drachenwald Blog", "link": "https://drachenwald.org", "merge": false, "showMedia": true, "type": "blog"},
 {"url": "https://thoragreylock.wordpress.com/feed", "name": "A Viking in Ireland", "link":"https://thoragreylock.wordpress.com/","merge": false,"showMedia":  true, "type": "blog"},
 {"url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCZ1t6evIxWLlZfnAbRv6VCQ", "name": "Anneleyn Cornelisse's Youtube Channel", "link": "https://www.youtube.com/channel/UCZ1t6evIxWLlZfnAbRv6VCQ", "merge": false, "showMedia": true, "type": "youtube"},
 {"url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCOgyueAjS1ZYYT_Texnv_7Q", "name": "Ranulf li Norreis's Youtube Channel", "link": "https://www.youtube.com/channel/UCOgyueAjS1ZYYT_Texnv_7Q", "merge": false, "showMedia": true, "type": "youtube"},

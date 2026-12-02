@@ -191,9 +191,9 @@ with io.open(thisis_json, 'r', encoding='utf-8') as f:
 
 from feedgen.feed import FeedGenerator
 fg = FeedGenerator()
-fg.id('https://drachenwald.sca.org/thisis/')
+fg.id('https://drachenwald.org/thisis/')
 fg.title('This is Drachenwald')
-fg.link( href='https://drachenwald.sca.org/thisis/',rel='self')
+fg.link( href='https://drachenwald.org/thisis/',rel='self')
 fg.subtitle('Updates from the Drachenwald populace on social media')
 
 
