@@ -74,7 +74,8 @@
     "showMedia": true,
     "type": "blog"
   },
-{"url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCiUSllJyXabbjEuU6MVzk0Q", "name": "Krake's Youtube Channel", "link": "http://www.youtube.com/@krake2859", "merge": false, "showMedia": true, "type": "youtube"}
+{"url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCiUSllJyXabbjEuU6MVzk0Q", "name": "Krake's Youtube Channel", "link": "http://www.youtube.com/@krake2859", "merge": false, "showMedia": true, "type": "youtube"},
+{"url": "https://valdasca.blogspot.com/feeds/posts/default", "name": "Valda's Arts and Sciences Musings", "link": "https://valdasca.blogspot.com/", "merge": false, "showMedia": true, "type": "blog"}
 
 
 ]
